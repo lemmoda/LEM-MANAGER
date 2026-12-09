@@ -1,0 +1,22 @@
+{
+  "name": "lem-moda-pos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema POS de LEM MODA preparado para Vercel y Google Sheets",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/index.js",
+    "check": "node --check api/index.js && node --check server/services/sheetsService.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "vercel": "^39.2.2"
+  },
+  "engines": { "node": ">=20" }
+}
